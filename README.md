@@ -221,17 +221,17 @@ finanscim/
 
 ```
 ┌─────────────────────────────────────────────────────────┐
-│                        API Layer                         │
-│                    (Controllers, DTOs)                   │
+│                        API Layer                        │
+│                    (Controllers, DTOs)                  │
 ├─────────────────────────────────────────────────────────┤
-│                   Application Layer                      │
-│              (Commands, Queries, Services)               │
+│                   Application Layer                     │
+│              (Commands, Queries, Services)              │
 ├─────────────────────────────────────────────────────────┤
-│                   Infrastructure Layer                   │
+│                   Infrastructure Layer                  │
 │           (EF Core, RabbitMQ, External Services)        │
 ├─────────────────────────────────────────────────────────┤
-│                     Domain Layer                         │
-│                (Entities, Value Objects)                 │
+│                     Domain Layer                        │
+│                (Entities, Value Objects)                │
 └─────────────────────────────────────────────────────────┘
 ```
 
