@@ -132,8 +132,9 @@ $RECYCLE.BIN/
 # Project Specific
 # ========================================
 
-## Claude AI
+## AI/Editor Config
 .claude/
+CLAUDE.md
 
 ## Docker volumes (if local)
 mysql_data/

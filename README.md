@@ -29,9 +29,21 @@
 
 ## Ekran Görüntüleri
 
-| Gösterge Paneli | İşlemler | Bütçeler |
-|:---:|:---:|:---:|
-| Dashboard ile finansal özet | İşlem listesi ve filtreleme | Bütçe takibi |
+<div align="center">
+
+### Gösterge Paneli
+![Dashboard](screenshots/dashboard.png)
+
+### İşlemler
+![Transactions](screenshots/transactions.png)
+
+### Kategoriler
+![Categories](screenshots/categories.png)
+
+### Bütçeler
+![Budgets](screenshots/budgets.png)
+
+</div>
 
 ## Teknoloji Yığını
 
